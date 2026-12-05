@@ -1,0 +1,41 @@
+flowchart LR
+    subgraph S1["1. Interfaz de Usuario (Python)"]
+        direction TB
+        U(["Usuario / Analista"])
+        IN[("Dataset CSV +<br/>Propuestas IA<br/>(linea_base.json)")]
+        UI["Interfaz Web Streamlit<br/>(Solo captura y visualización;<br/>sin lógica de negocio)"]
+        U <--> UI
+        IN --> UI
+    end
+
+    subgraph S2["2. Núcleo Declarativo (SWI-Prolog)"]
+        direction TB
+        R["Motor de Validación<br/>(reglas_validacion.pl)<br/>Unificación, recursividad,<br/>backtracking, corte y orden superior"]
+        A["Módulo de Aprendizaje<br/>(aprendizaje.pl)<br/>Predicados dinámicos y<br/>library(persistency)"]
+    end
+
+    subgraph S3["3. Base de Conocimiento (.pl)"]
+        direction TB
+        KB1[("Catálogo INEC<br/>(kb_inec.pl)<br/>Provincias, cantones,<br/>parroquias")]
+        KB2[("Catálogo Wikidata<br/>(kb_wikidata.pl)<br/>Entidades QId y<br/>códigos ISO")]
+        KB3[("Memoria Persistente<br/>(db_alias.pl)<br/>Alias aprendidos<br/>tras reinicio")]
+    end
+
+    UI -->|"Petición JSON"| R
+    R -->|"Resultados y alertas (JSON)"| UI
+    UI -->|"Confirmación de alias"| A
+
+    R -->|"Consultas SLD"| KB1
+    R -->|"Enlace semántico"| KB2
+    R -->|"Consulta alias"| KB3
+    A <-->|"assert / retract<br/>(lectura y escritura)"| KB3
+
+    style S1 fill:#f4f7fb,stroke:#3b6ea5,stroke-width:1.5px,color:#111
+    style S2 fill:#eef7f0,stroke:#2e7d32,stroke-width:1.5px,color:#111
+    style S3 fill:#fdf6ec,stroke:#b86b00,stroke-width:1.5px,color:#111
+    style UI fill:#ffffff,stroke:#3b6ea5,color:#111
+    style R fill:#ffffff,stroke:#2e7d32,color:#111
+    style A fill:#ffffff,stroke:#2e7d32,color:#111
+    style KB1 fill:#ffffff,stroke:#b86b00,color:#111
+    style KB2 fill:#ffffff,stroke:#b86b00,color:#111
+    style KB3 fill:#ffffff,stroke:#b86b00,color:#111
