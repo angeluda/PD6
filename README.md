@@ -61,7 +61,7 @@ Sistema híbrido que utiliza una base de conocimiento y reglas en SWI-Prolog par
 ```bash
 uv run streamlit run main.py
 ```
-2. Reproducir experimentos del artículo:*
+2. Reproducir experimentos del artículo:
 * [Paso 1: ej. Seleccionar `dataset_1_salud_camas_hospitalarias_2024.csv` en la interfaz...]
 * [Paso 2: ej. Ejecutar la validación contra `linea_base.json` para obtener las métricas de la Tabla X del artículo.]
 
