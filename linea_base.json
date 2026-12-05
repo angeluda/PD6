@@ -1,0 +1,366 @@
+[
+{
+    "dataset": "dataset_1_salud_camas_hospitalarias_2024",
+    "predicciones": [
+    {
+        "columna": "columna 1",
+        "etiqueta_propuesta": "provincia",
+        "concepto_wikidata": "provincia de Ecuador",
+        "confianza": 0.99,
+        "justificacion_breve": "Contiene nombres de provincias ecuatorianas como Azuay, Pichincha, Chimborazo, Loja, Los Ríos, Cañar y Santo Domingo de los Tsáchilas."
+    },
+    {
+        "columna": "columna 2",
+        "etiqueta_propuesta": "canton",
+        "concepto_wikidata": "cantón de Ecuador",
+        "confianza": 0.99,
+        "justificacion_breve": "Contiene nombres de cantones del Ecuador como Azogues, Cuenca, Riobamba, Santo Domingo, Quito, Ventanas y Loja."
+    },
+    {
+        "columna": "columna 3",
+        "etiqueta_propuesta": "parroquia",
+        "concepto_wikidata": "parroquia de Ecuador",
+        "confianza": 0.98,
+        "justificacion_breve": "Contiene nombres de parroquias urbanas y rurales ecuatorianas como Huaynacápac, Lizarzaburu, Río Toachi, Tumbaco, La Concepción, Bombolí, San Sebastián y Valle."
+    },
+    {
+        "columna": "columna 4",
+        "etiqueta_propuesta": "otro",
+        "concepto_wikidata": null,
+        "confianza": 0.99,
+        "justificacion_breve": "Clasifica el tipo de zona geográfica en Urbana o Rural, no una división político-administrativa específica."
+    },
+    {
+        "columna": "columna 5",
+        "etiqueta_propuesta": "otro",
+        "concepto_wikidata": "tipo de establecimiento de salud",
+        "confianza": 0.99,
+        "justificacion_breve": "Describe la categoría o tipología del establecimiento de salud como hospital básico o hospital general."
+    },
+    {
+        "columna": "columna 6",
+        "etiqueta_propuesta": "otro",
+        "concepto_wikidata": null,
+        "confianza": 0.99,
+        "justificacion_breve": "Indica la clasificación clínica o tipo de atención hospitalaria como Agudo, Crónico o Sin tipo hospitales básicos."
+    },
+    {
+        "columna": "columna 7",
+        "etiqueta_propuesta": "otro",
+        "concepto_wikidata": "entidad",
+        "confianza": 0.99,
+        "justificacion_breve": "Identifica la institución o tipo de entidad propietaria del establecimiento de salud."
+    },
+    {
+        "columna": "columna 8",
+        "etiqueta_propuesta": "otro",
+        "concepto_wikidata": "sector económico",
+        "confianza": 0.99,
+        "justificacion_breve": "Clasifica el sector de pertenencia del establecimiento entre público y privado con o sin fines de lucro."
+    }]
+},
+{
+    "dataset": "dataset_2_tramites_registro_civil_matrimonios_2025",
+    "predicciones": [
+    {
+        "columna": "columna1",
+        "etiqueta_propuesta": "provincia",
+        "concepto_wikidata": "provincia de Ecuador",
+        "confianza": 0.99,
+        "justificacion_breve": "Contiene nombres de provincias de Ecuador: Bolívar y Morona Santiago."
+    },
+    {
+        "columna": "columna2",
+        "etiqueta_propuesta": "canton",
+        "concepto_wikidata": "cantón de Ecuador",
+        "confianza": 0.99,
+        "justificacion_breve": "Contiene nombres de cantones ecuatorianos correspondientes a las provincias indicadas: Guaranda y Morona."
+    },
+    {
+        "columna": "columna3",
+        "etiqueta_propuesta": "parroquia",
+        "concepto_wikidata": "parroquia de Ecuador",
+        "confianza": 0.99,
+        "justificacion_breve": "Contiene nombres de parroquias urbanas y cabeceras cantonales ecuatorianas: Ángel Polibio Cháves y Macas."
+    },
+    {
+        "columna": "columna4",
+        "etiqueta_propuesta": "otro",
+        "concepto_wikidata": "año",
+        "confianza": 0.99,
+        "justificacion_breve": "Representa un año calendario (2025) asociado al trámite."
+    },
+    {
+        "columna": "columna5",
+        "etiqueta_propuesta": "otro",
+        "concepto_wikidata": "mes",
+        "confianza": 0.99,
+        "justificacion_breve": "Contiene nombres de meses del calendario (Enero)."
+    },
+    {
+        "columna": "columna6",
+        "etiqueta_propuesta": "otro",
+        "concepto_wikidata": "día del mes",
+        "confianza": 0.99,
+        "justificacion_breve": "Contiene valores numéricos de dos dígitos correspondientes al día del mes (07, 09)."
+    },
+    {
+        "columna": "columna7",
+        "etiqueta_propuesta": "otro",
+        "concepto_wikidata": "fecha",
+        "confianza": 0.99,
+        "justificacion_breve": "Contiene fechas completas en formato mes/día/año (1/7/2025, 1/9/2025)."
+    },
+    {
+        "columna": "columna8",
+        "etiqueta_propuesta": "otro",
+        "concepto_wikidata": null,
+        "confianza": 0.98,
+        "justificacion_breve": "Contiene un conteo numérico (0) o la categoría Sin información, sin relación territorial."
+    },
+    {
+        "columna": "columna9",
+        "etiqueta_propuesta": "otro",
+        "concepto_wikidata": null,
+        "confianza": 0.98,
+        "justificacion_breve": "Contiene respuestas categóricas binarias (No) o Sin información."
+    },
+    {
+        "columna": "columna10",
+        "etiqueta_propuesta": "otro",
+        "concepto_wikidata": "nacionalidad",
+        "confianza": 0.99,
+        "justificacion_breve": "Indica el gentilicio o nacionalidad de la persona (Ecuatoriano)."
+    },
+    {
+        "columna": "columna11",
+        "etiqueta_propuesta": "otro",
+        "concepto_wikidata": "país",
+        "confianza": 0.99,
+        "justificacion_breve": "Contiene el nombre de un país (Ecuador), no una división subnacional."
+    },
+    {
+        "columna": "columna12",
+        "etiqueta_propuesta": "otro",
+        "concepto_wikidata": "sexo",
+        "confianza": 0.99,
+        "justificacion_breve": "Especifica el sexo del contrayente (Hombre)."
+    },
+    {
+        "columna": "columna13",
+        "etiqueta_propuesta": "otro",
+        "concepto_wikidata": "año",
+        "confianza": 0.99,
+        "justificacion_breve": "Contiene años de nacimiento (1954, 1993, 1994, 1995)."
+    },
+    {
+        "columna": "columna14",
+        "etiqueta_propuesta": "otro",
+        "concepto_wikidata": "mes",
+        "confianza": 0.99,
+        "justificacion_breve": "Contiene nombres de meses (Abril, Mayo, Octubre, Noviembre, Diciembre)."
+    },
+    {
+        "columna": "columna15",
+        "etiqueta_propuesta": "otro",
+        "concepto_wikidata": "día del mes",
+        "confianza": 0.99,
+        "justificacion_breve": "Contiene números enteros correspondientes al día del mes (1, 8, 23, 24, 28)."
+    },
+    {
+        "columna": "columna16",
+        "etiqueta_propuesta": "otro",
+        "concepto_wikidata": "fecha de nacimiento",
+        "confianza": 0.99,
+        "justificacion_breve": "Contiene fechas completas en formato año/mes/día correspondientes al nacimiento."
+    },
+    {
+        "columna": "columna17",
+        "etiqueta_propuesta": "otro",
+        "concepto_wikidata": "edad",
+        "confianza": 0.99,
+        "justificacion_breve": "Contiene valores numéricos que representan la edad en años (29, 30, 31, 70)."
+    },
+    {
+        "columna": "columna18",
+        "etiqueta_propuesta": "otro",
+        "concepto_wikidata": null,
+        "confianza": 0.99,
+        "justificacion_breve": "Contiene un contador numérico pequeño (0, 1) correspondiente a un atributo demográfico del trámite."
+    },
+    {
+        "columna": "columna19",
+        "etiqueta_propuesta": "otro",
+        "concepto_wikidata": "estado civil",
+        "confianza": 0.99,
+        "justificacion_breve": "Describe el estado civil previo de la persona (Soltero, Divorciado)."
+    },
+    {
+        "columna": "columna20",
+        "etiqueta_propuesta": "otro",
+        "concepto_wikidata": "grupo étnico",
+        "confianza": 0.99,
+        "justificacion_breve": "Registra la autoidentificación étnica (Mestizo) o Sin información."
+    },
+    {
+        "columna": "columna21",
+        "etiqueta_propuesta": "otro",
+        "concepto_wikidata": "nivel educativo",
+        "confianza": 0.99,
+        "justificacion_breve": "Indica el nivel de instrucción alcanzado (Educación media / Bachillerato) o Sin información."
+    },
+    {
+        "columna": "columna22",
+        "etiqueta_propuesta": "otro",
+        "concepto_wikidata": null,
+        "confianza": 0.98,
+        "justificacion_breve": "Contiene valores afirmativos (Si) o Sin información correspondientes a una variable booleana."
+    },
+    {
+        "columna": "columna23",
+        "etiqueta_propuesta": "provincia",
+        "concepto_wikidata": "provincia de Ecuador",
+        "confianza": 0.99,
+        "justificacion_breve": "Contiene nombres de provincias de Ecuador (Bolívar, Morona Santiago)."
+    },
+    {
+        "columna": "columna24",
+        "etiqueta_propuesta": "canton",
+        "concepto_wikidata": "cantón de Ecuador",
+        "confianza": 0.99,
+        "justificacion_breve": "Contiene nombres de cantones ecuatorianos (Guaranda, Morona)."
+    },
+    {
+        "columna": "columna25",
+        "etiqueta_propuesta": "parroquia",
+        "concepto_wikidata": "parroquia de Ecuador",
+        "confianza": 0.99,
+        "justificacion_breve": "Contiene nombres de parroquias ecuatorianas (Ángel Polibio Cháves y Macas, cabecera cantonal y capital provincial)."
+    },
+    {
+        "columna": "columna26",
+        "etiqueta_propuesta": "otro",
+        "concepto_wikidata": null,
+        "confianza": 0.99,
+        "justificacion_breve": "Indica la clasificación del área geográfica (Urbana), no una entidad territorial específica."
+    },
+    {
+        "columna": "columna27",
+        "etiqueta_propuesta": "otro",
+        "concepto_wikidata": "nacionalidad",
+        "confianza": 0.99,
+        "justificacion_breve": "Indica el gentilicio o nacionalidad de la segunda persona contrayente (Ecuatoriana)."
+    },
+    {
+        "columna": "columna28",
+        "etiqueta_propuesta": "otro",
+        "concepto_wikidata": "país",
+        "confianza": 0.99,
+        "justificacion_breve": "Contiene el nombre de un país (Ecuador), no una división político-administrativa interna."
+    },
+    {
+        "columna": "columna29",
+        "etiqueta_propuesta": "otro",
+        "concepto_wikidata": "sexo",
+        "confianza": 0.99,
+        "justificacion_breve": "Indica el sexo del segundo contrayente (Mujer)."
+    },
+    {
+        "columna": "columna30",
+        "etiqueta_propuesta": "otro",
+        "concepto_wikidata": "año",
+        "confianza": 0.99,
+        "justificacion_breve": "Contiene años de nacimiento (1965, 1992, 1993, 1997, 1998)."
+    },
+    {
+        "columna": "columna31",
+        "etiqueta_propuesta": "otro",
+        "concepto_wikidata": "mes",
+        "confianza": 0.99,
+        "justificacion_breve": "Contiene nombres de meses (Enero, Julio, Septiembre, Octubre)."
+    },
+    {
+        "columna": "columna32",
+        "etiqueta_propuesta": "otro",
+        "concepto_wikidata": "día del mes",
+        "confianza": 0.99,
+        "justificacion_breve": "Contiene valores numéricos del día del mes (2, 9, 10, 16, 28)."
+    },
+    {
+        "columna": "columna33",
+        "etiqueta_propuesta": "otro",
+        "concepto_wikidata": "fecha de nacimiento",
+        "confianza": 0.99,
+        "justificacion_breve": "Contiene fechas completas en formato año/mes/día correspondientes al nacimiento."
+    },
+    {
+        "columna": "columna34",
+        "etiqueta_propuesta": "otro",
+        "concepto_wikidata": "edad",
+        "confianza": 0.99,
+        "justificacion_breve": "Contiene valores numéricos que representan la edad en años (26, 27, 31, 32, 59)."
+    },
+    {
+        "columna": "columna35",
+        "etiqueta_propuesta": "otro",
+        "concepto_wikidata": null,
+        "confianza": 0.99,
+        "justificacion_breve": "Contiene un conteo numérico pequeño (0, 1) relacionado con antecedentes del registro."
+    },
+    {
+        "columna": "columna36",
+        "etiqueta_propuesta": "otro",
+        "concepto_wikidata": "estado civil",
+        "confianza": 0.99,
+        "justificacion_breve": "Describe el estado civil previo de la persona (Soltero, Divorciado)."
+    },
+    {
+        "columna": "columna37",
+        "etiqueta_propuesta": "otro",
+        "concepto_wikidata": "grupo étnico",
+        "confianza": 0.99,
+        "justificacion_breve": "Registra la autoidentificación étnica (Mestizo) o Sin información."
+    },
+    {
+        "columna": "columna38",
+        "etiqueta_propuesta": "otro",
+        "concepto_wikidata": "nivel educativo",
+        "confianza": 0.99,
+        "justificacion_breve": "Indica el nivel de instrucción alcanzado (Educación media / Bachillerato) o Sin información."
+    },
+    {
+        "columna": "columna39",
+        "etiqueta_propuesta": "otro",
+        "concepto_wikidata": null,
+        "confianza": 0.98,
+        "justificacion_breve": "Contiene valores afirmativos (Si) o Sin información correspondientes a una variable binaria."
+    },
+    {
+        "columna": "columna40",
+        "etiqueta_propuesta": "provincia",
+        "concepto_wikidata": "provincia de Ecuador",
+        "confianza": 0.99,
+        "justificacion_breve": "Contiene nombres de provincias ecuatorianas (Bolívar, Morona Santiago)."
+    },
+    {
+        "columna": "columna41",
+        "etiqueta_propuesta": "canton",
+        "concepto_wikidata": "cantón de Ecuador",
+        "confianza": 0.99,
+        "justificacion_breve": "Contiene nombres de cantones ecuatorianos (Guaranda, Morona)."
+    },
+    {
+        "columna": "columna42",
+        "etiqueta_propuesta": "parroquia",
+        "concepto_wikidata": "parroquia de Ecuador",
+        "confianza": 0.99,
+        "justificacion_breve": "Contiene nombres de parroquias ecuatorianas (Ángel Polibio Cháves y Macas, cabecera cantonal y capital provincial)."
+    },
+    {
+        "columna": "columna43",
+        "etiqueta_propuesta": "otro",
+        "concepto_wikidata": null,
+        "confianza": 0.99,
+        "justificacion_breve": "Indica el tipo de área geográfica (Urbana), no una división político-administrativa específica."
+    }]
+}]
